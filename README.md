@@ -1,2 +1,2 @@
-# Aplikasi-peminjaman-barang-berbasis-web
-Aplikasi Peminjaman Barang Sekolah berbasis Web menggunakan PHP dan MySQL - Proyek UKK SMK.
+# Aplikasi-peminjaman-alat-berbasis-web
+Aplikasi Peminjaman Alat Sekolah berbasis Web menggunakan PHP dan MySQL - Proyek UKK SMK.
